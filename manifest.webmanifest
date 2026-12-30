@@ -1,0 +1,9 @@
+{
+  "name": "LifeOS — Personal OS",
+  "short_name": "LifeOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f2",
+  "theme_color": "#f5f5f2",
+  "icons": []
+}
