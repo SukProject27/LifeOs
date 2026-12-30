@@ -28,3 +28,6 @@ Para instalar en móvil como PWA, publica la carpeta en un hosting HTTPS estáti
 
 ## Notas de datos
 Los estados históricos se han importado según los símbolos ✓ y ◦ de las listas compartidas. Algunos objetivos generales y sus subobjetivos pueden duplicarse intencionadamente para conservar la estructura original. El objetivo “1 P per week” se conserva literalmente como “One P per week — on progress” hasta que se aclare su significado.
+
+
+v1.0.2: importación de backups ahora solicita la contraseña del backup y deriva la clave usando la sal incluida en el archivo, permitiendo restaurar en otro navegador.
