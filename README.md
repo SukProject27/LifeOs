@@ -1,4 +1,4 @@
-# LifeOS v1 — prototipo local-first
+# LifeOS v1.0.1 — prototipo local-first
 
 ## Qué incluye
 - Objetivos históricos 2024–2027 importados desde las listas compartidas.
