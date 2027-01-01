@@ -1,14 +1,17 @@
-# LifeOS 2.0
+# LifeOS 2.2 — instalación limpia
 
-Incluye el histórico 2024–2027 y añade:
-- Daily Command Center con tareas del día.
-- Monk Mode configurable, con reglas diarias e histórico de periodos.
-- Analytics básicos de objetivos, journaling, tareas y XP.
-- Gamificación sencilla: +10 XP por tarea completada.
-- Conserva la bóveda cifrada local-first y los backups.
+Esta versión inicia una bóveda nueva e independiente (base de datos local `LifeOSFresh`). No intenta abrir la bóveda anterior `LifeOS`.
 
-## Actualización
-Sube los cuatro archivos de esta carpeta a la raíz del mismo repositorio GitHub Pages y confirma los cambios. No borres la bóveda local ni limpies los datos del navegador. Antes de actualizar, conserva tu backup cifrado.
+## Instalación
+Sube y sustituye en la raíz del repositorio GitHub Pages estos cuatro archivos:
+- `index.html`
+- `manifest.webmanifest`
+- `sw.js`
+- `README.md`
 
-## Limitaciones
-No hay sincronización entre dispositivos. Los recordatorios push programados con la app cerrada no están implementados. El progreso de tareas y XP se guarda localmente. Esta versión no ha pasado una auditoría de seguridad.
+Confirma los cambios (Commit changes), espera a que GitHub Pages publique y abre la URL del sitio. La app debería mostrar «Crea tu contraseña».
+
+## Importante
+La bóveda anterior no se elimina; simplemente queda separada y no se utiliza en esta instalación. No borres datos de Safari/Chrome. Guarda tu nueva contraseña: no se puede recuperar.
+
+Los datos se guardan localmente en el navegador. No hay sincronización entre dispositivos ni auditoría de seguridad independiente.
